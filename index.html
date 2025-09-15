@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="bg-popup">
+        <div class="popup popup-massage-happy" style="--background: #3d405b">
+          <div class="image">
+            <img
+              width="80"
+              height="80"
+              src="./grinning-face-with-big-eyes-emoji-icon.svg"
+              alt="happy"
+            />
+          </div>
+          <div class="massage">
+            <p>great ! you won</p>
+          </div>
+          <div class="buttons">
+            <button type="button try-btn">try again</button>
+            <button type="button next-btn">next level</button>
+          </div>
+        </div>
+        <div class="popup popup-massage-sad" style="--background: #3d405b">
+          <div class="image">
+            <img
+              width="80"
+              height="80"
+              src="./confused-color-icon.svg"
+              alt="happy"
+            />
+          </div>
+          <div class="massage">
+            <p>sorry ! you felled</p>
+          </div>
+          <div class="buttons">
+            <button type="button try-btn">try again</button>
+            <button type="button next-btn">next level</button>
+          </div>
+        </div>
+        <div class="popup popup-going" style="--background: #3d405b">
+          <div class="image">
+            <img
+              width="80"
+              height="80"
+              src="./star-struck-emoji-icon.svg"
+              alt="happy"
+            />
+          </div>
+          <div class="massage">
+            <p>start playing</p>
+          </div>
+          <div class="buttons">
+            <button class="easy-btn" type="button try-btn">easy</button>
+            <button class="normal-btn" type="button try-btn">normal</button>
+            <button class="hart-btn" type="button next-btn">hard</button>
+          </div>
+        </div>
+      </div>
+      <div class="game-container">
+        <div class="info-container">
+          <div class="count-up-gus">
+            <span class="info-span">try : <span>1</span></span>
+          </div>
+          <div class="count-down-gus">
+            <span class="info-span">remaining : <span>5</span></span>
+          </div>
+          <div class="level-gus">
+            <span class="info-span">level : <span>hard</span></span>
+          </div>
+        </div>
+        <div class="form-container">
+          <div class="top-part">
+            <input
+              type="number"
+              class="input-btn"
+              placeholder="write your gus ..."
+            />
+            <div class="count-numbers">
+              <span>4</span>
+            </div>
+          </div>
+          <button type="button" class="form-btn">send</button>
+          <div class="massage">
+            <p></p>
+          </div>
+        </div>
+        <div class="history-container">
+          <div class="history">
+            <table>
+              <thead>
+                <tr>
+                  <th>answer</th>
+                  <th>in try</th>
+                  <th>level</th>
+                </tr>
+              </thead>
+              <tbody>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
